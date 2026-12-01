@@ -386,7 +386,7 @@
 - [ice-blockchain/eskimo](https://github.com/ice-blockchain/eskimo) - Eskimo is a Golang service that handles User Account Management on the ice network.
 - [ice-blockchain/santa](https://github.com/ice-blockchain/santa) - Santa brings presents to people. The ice owners get special presents based on how good they've been all year.
 - [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) - OpenTelemetry Collector
-- [encoredev/encore](https://github.com/encoredev/encore) - Infrastructure orchestration from local to your cloud
+- [encoredev/encore](https://github.com/encoredev/encore) - The platform where your AI agents build, validate against real infrastructure, and deploy to your own AWS or GCP account.
 - [glasskube/glasskube](https://github.com/glasskube/glasskube) - 🧊 The next generation Package Manager for Kubernetes 📦 Featuring a GUI and a CLI. Glasskube packages are dependency aware, GitOps ready and can get automatic updates via a central public package repos
 - [kubernetes/enhancements](https://github.com/kubernetes/enhancements) - Enhancements tracking repo for Kubernetes
 - [grafana/grafana](https://github.com/grafana/grafana) - The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.
@@ -473,7 +473,7 @@
 - [rustdesk/doc.rustdesk.com](https://github.com/rustdesk/doc.rustdesk.com) - Document of RustDesk
 - [danielpmc/DanBot-Dashboard](https://github.com/danielpmc/DanBot-Dashboard) - Moderation, Music, Fun commands + many more.
 - [pabio/redirect-russia](https://github.com/pabio/redirect-russia) - 🇺🇦 Redirect Russian traffic from your site to support Ukraine
-- [thedev-id/thedev.id](https://github.com/thedev-id/thedev.id) - Identity for developers on the web.
+- [upsetdev/thedev.id](https://github.com/upsetdev/thedev.id) - Identity for developers on the web.
 - [zubkov-andrei/pg_profile](https://github.com/zubkov-andrei/pg_profile) - Postgres historic workload reports
 - [piellardj/chalet-lepanoramique](https://github.com/piellardj/chalet-lepanoramique) - Static hotel website I built for my friend's chalet.
 - [codewithsadee/filmlane](https://github.com/codewithsadee/filmlane) - Filmlane is a fully responsive movie website page
@@ -1735,7 +1735,7 @@
 - [cloudflare/vinext](https://github.com/cloudflare/vinext) - Vite plugin that reimplements the Next.js API surface — deploy anywhere
 - [ahmadawais/ramadan-cli](https://github.com/ahmadawais/ramadan-cli) - CLI to check Sehar and Iftar times in Ramadan anywhere in the world.
 - [TinyAGI/tinyagi](https://github.com/TinyAGI/tinyagi) - TinyAGI is the agent teams orchestrator for One Person Company. (fka TinyClaw)
-- [koala73/worldmonitor](https://github.com/koala73/worldmonitor) - Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface
+- [koala73/worldmonitor](https://github.com/koala73/worldmonitor) - Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
 - [blendi-remade/sprite-sheet-creator](https://github.com/blendi-remade/sprite-sheet-creator) - Create your own playable 2D characters and maps, powered by fal.ai
 - [davideast/stitch-mcp](https://github.com/davideast/stitch-mcp) - A CLI for moving AI-generated UI designs from Google’s Stitch platform into your development workflow.
 - [xt42io/envii](https://github.com/xt42io/envii) - Backup and restore environment variables across machines in seconds
@@ -2338,6 +2338,7 @@
 - [supabase/supabase](https://github.com/supabase/supabase) - The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.
 - [withastro/astro](https://github.com/withastro/astro) - The web framework for content-driven websites.
 - [vercel/ms](https://github.com/vercel/ms) - Tiny millisecond conversion utility
+- [pterodactyl/documentation](https://github.com/pterodactyl/documentation) - Pterodactyl's documentation is open source! This repository contains the documentation for installing and updating both the panel and the daemon.
 - [TeamDmod/prelaunch](https://github.com/TeamDmod/prelaunch) - 🌟 The dmod.gg prelaunch site!
 - [TeamDmod/dmod](https://github.com/TeamDmod/dmod) - 🌎 Innovating the Moderation industry. Moderator and Community Owner tools, resources, and improved accessibility.
 - [Milo123459/swords](https://github.com/Milo123459/swords) - Swords provides widgets for the terminal. Just like shields, but swords!
@@ -2416,7 +2417,6 @@
 - [nuxt/website-v2](https://github.com/nuxt/website-v2) - Nuxt 2 Documentation Website
 - [Androz2091/slash-commands-gui](https://github.com/Androz2091/slash-commands-gui) - GUI tool to explore Slash Commands of your bot, built on Vue 3 and TailwindCSS 🚀
 - [PanJiaChen/vue-element-admin](https://github.com/PanJiaChen/vue-element-admin) - :tada: A magical vue admin                                                                https://panjiachen.github.io/vue-element-admin
-- [pterodactyl/documentation](https://github.com/pterodactyl/documentation) - Pterodactyl's documentation is open source! This repository contains the documentation for installing and updating both the panel and the daemon.
 - [discordjs/website](https://github.com/discordjs/website) - The discord.js site what else
 - [Sank6/Cellular-Automaton-3D](https://github.com/Sank6/Cellular-Automaton-3D) - A 3D cellular automaton  based on Conway's game of life
 - [Androz2091/scratch-for-discord](https://github.com/Androz2091/scratch-for-discord) - 🐱Create your own Discord Bot easily using Scratch-styled blocks! Made with Vue.js

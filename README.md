@@ -2145,7 +2145,6 @@
 - [revertinc/revert](https://github.com/revertinc/revert) - Revert makes it incredibly easy to build integrations with any third party API
 - [upptime/upptime-core](https://github.com/upptime/upptime-core) - ⚙️ Core functionality that powers both Upptime and CLI
 - [vercel/examples](https://github.com/vercel/examples) - Enjoy our curated collection of examples and solutions. Use these patterns to build your own robust and scalable applications.
-- [tinybirdco/web-analytics-starter-kit](https://github.com/tinybirdco/web-analytics-starter-kit) - Tinybird Web Analytics template
 - [louislam/redbean-node](https://github.com/louislam/redbean-node) - RedBeanNode is an easy to use ORM tool for Node.js, strongly inspired by RedBeanPHP.
 - [adrianhajdin/project_nextjs13_flexibble](https://github.com/adrianhajdin/project_nextjs13_flexibble) - 
 - [Nutlope/twitterbio](https://github.com/Nutlope/twitterbio) - Generate your Twitter bio with AI

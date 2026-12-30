@@ -718,7 +718,7 @@
 - [vercel/ncc](https://github.com/vercel/ncc) - Compile a Node.js project into a single file. Supports TypeScript, binary addons, dynamic requires.
 - [cyclic-software/cyclinks](https://github.com/cyclic-software/cyclinks) - 
 - [mewzax/Discord-RPC-Selfbot](https://github.com/mewzax/Discord-RPC-Selfbot) - The Perfect Discord RPC | Spotify, Twitch, Game status | FULLY CUSTOMIZABLE | Better than other RPC because no need to have Discord running in background | Free Hosting on replit.com 24h/7
-- [Ephem/react-lightyear](https://github.com/Ephem/react-lightyear) - A Suspense enabled React server renderer
+- [Ephem/react](https://github.com/Ephem/react) - React fork for contributions. The old react-lightyear project is on the `lightyear` branch.
 - [AllTwinkleStars/Room_Booking](https://github.com/AllTwinkleStars/Room_Booking) - 
 - [NovoManu/node-webcontainers](https://github.com/NovoManu/node-webcontainers) - 
 - [zloirock/core-js](https://github.com/zloirock/core-js) - Standard Library

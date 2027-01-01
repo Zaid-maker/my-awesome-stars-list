@@ -915,7 +915,7 @@
 - [DanBot-Hosting/DBH-Manage](https://github.com/DanBot-Hosting/DBH-Manage) - This project is no longer maintained nor should be used under any condition. It will remain publicly available but will not receive any updates.
 - [icelikespy/Socket](https://github.com/icelikespy/Socket) - Discord Bot build solely for developers of all types and languages.
 - [timotejroiko/discord.js-light](https://github.com/timotejroiko/discord.js-light) - All the power of discord.js, zero caching. This library modifies discord.js's internal classes and functions in order to give you full control over its caching behaviour.
-- [Carleslc/MyAnime](https://github.com/Carleslc/MyAnime) - Watch your favourite animes with your usual provider, synchronized with MyAnimeList.
+- [Carleslc/MyAnime](https://github.com/Carleslc/MyAnime) - Watch your favourite animes with your usual provider, synchronized with MyAnimeList, AniList and Kitsu.
 - [blueedgetechno/win11React](https://github.com/blueedgetechno/win11React) - Windows 11 in React 💻🌈⚡
 - [Androz2091/discord-sync-commands](https://github.com/Androz2091/discord-sync-commands) - Easily keep your bot's slash commands synchronized with Discord
 - [nasa/cumulus](https://github.com/nasa/cumulus) - Cumulus Framework + Cumulus API
@@ -1756,7 +1756,7 @@
 - [xt42io/gh-chat](https://github.com/xt42io/gh-chat) - 
 - [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) - OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering.
 - [vercel-labs/ralph-loop-agent](https://github.com/vercel-labs/ralph-loop-agent) - Continuous Autonomy for the AI SDK
-- [rohanprasadofficial/localflare](https://github.com/rohanprasadofficial/localflare) - local cloudflare
+- [rohanprasadofficial/localflare](https://github.com/rohanprasadofficial/localflare) - Local development and testing for Cloudflare Workers. Inspect D1, KV, R2, Durable Objects and Queues in Localflare Studio.
 - [toon-format/toon](https://github.com/toon-format/toon) - 🎒 Token-Oriented Object Notation (TOON) – compact, human-readable serialization of JSON data for LLM prompts. TypeScript SDK, CLI, benchmarks.
 - [Zaid-maker/DevMeter](https://github.com/Zaid-maker/DevMeter) - 
 - [f1shy-dev/distracted](https://github.com/f1shy-dev/distracted) - blocks distracting websites! annoy you to get back on them...
